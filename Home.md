@@ -15,7 +15,7 @@ LRouter 是一个 Android 路由框架，给组件化项目提供路由，依赖
 # 使用入门
 * [使用指南](https://github.com/aleyn97/router/blob/main/README.md)
 # 迁移指南
-[从Arouter 迁移到 LRouter]()
+[从Arouter 迁移到 LRouter](https://github.com/aleyn97/router/wiki/ARouter-%E8%BF%81%E7%A7%BB%E5%88%B0-LRouter)
 # 常见问题
 [FAQ]()
 
