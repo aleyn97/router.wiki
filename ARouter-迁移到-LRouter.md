@@ -1,4 +1,3 @@
-# 手动迁移
 在 build.gradle 文件中删除 ARouter 相关引用，并添加 LRouter 引用。完成之后可以编译下项目，这时所有使用到 ARouter的类都会有报错。根据报错信息来定位要修改的类文件。
 ## 1，删除初始化代码
 删除 Application 中的 `ARouter.init(context)` 初始化代码。LRouter 会自动初始化不用声明
