@@ -12,7 +12,7 @@ LRouter 是一个 Android 路由框架，给组件化项目提供路由，依赖
 9. 支持Object 参数传递
 10. 支持 Fragment
 
-## 使用入门
+# 使用入门
 * [使用指南](https://github.com/aleyn97/router/blob/main/README.md)
 # 迁移指南
 [从Arouter 迁移到 LRouter]()
